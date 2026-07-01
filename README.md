@@ -1,2 +1,2 @@
 # python-learning
-Python learning journey from basics to mini projects with daily practice tasks and code examples.
+This repository contains my Python practice tasks and mini projects from basic to advanced level.
